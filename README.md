@@ -48,3 +48,9 @@ noise experiments.
 - results/: numerical results in CSV format
 - requirements.txt: Python dependencies
 - README.md: project instructions
+
+## Final Report
+
+[View the final project report (PDF)](Thomas%20Lavadinho.pdf)
+
+The report includes mathematical derivations, convergence analysis, noise sensitivity, floating-point precision, and optimal step-size predictions compared with experimental results.
